@@ -110,6 +110,9 @@ when an event does not go as planned — skills I bring into every project.
 
 *A real shop. Real customers. One QR code. Zero middlemen.*
 
+<p align="center"><a href="https://foodie-maniac.web.app"><img src="assets/foodie-maniac-card.png" alt="FOODIE MANIAC live ordering website" width="720" /></a></p>
+
+
 A live ordering system for a small fast-food shop: direct UPI payment with the
 exact cart total, orders on the owner's WhatsApp, live-location sharing,
 demand voting, and a write-only Firestore database — on one permanent link.
@@ -137,6 +140,9 @@ published the LoRA adapters to Hugging Face Hub.
 ### 🌍 [Offline Disaster Reporting System](https://github.com/Harisha1708/offline-disaster-reporting-system) · [Live app](https://mini-project-5d70a.web.app)
 
 *Offline-first PWA · IndexedDB · Firebase sync · GPS*
+
+<p align="center"><a href="https://mini-project-5d70a.web.app"><img src="assets/disaster-card.png" alt="Offline Disaster Reporting System" width="720" /></a></p>
+
 
 Report emergencies even without internet: reports are saved on the device
 and sync automatically when connectivity returns, with GPS location and a
