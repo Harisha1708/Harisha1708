@@ -10,6 +10,7 @@
   <a href="https://github.com/Harisha1708/foodie-maniac-website"><img src="https://img.shields.io/badge/Featured-FOODIE%20MANIAC-d92323?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://foodie-maniac.web.app"><img src="https://img.shields.io/badge/Live-foodie--maniac.web.app-06B6D4?style=for-the-badge&logo=firebase&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Duolingo-500%20day%20streak-58CC02?style=for-the-badge&logo=duolingo&logoColor=white" />
+  <a href="https://www.linkedin.com/in/harisha-s-"><img src="https://img.shields.io/badge/LinkedIn-Harisha%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:harishanaga17@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -63,6 +64,7 @@ college events, because building with people is as important as building with co
   technical scheduling and on-ground event execution
 - **Student organiser/coordinator — IBM Hackathon** at my college, with my team
 - **Student coordinator — C-DAC program**
+- **Student Coordinator & Master of Ceremony — SCOFT 2026** international conference; coordinated pre-conference technical talks
 - Coordinated conference papers and college event management with my team
 
 Coordination taught me planning, communication, teamwork and staying calm
@@ -81,6 +83,22 @@ when an event does not go as planned — skills I bring into every project.
   and in learning AI. One day at a time, every day.
 
 </details>
+
+---
+
+## 🏆 Achievements & Highlights
+
+- 🎓 **EPAM Systems India Scholarship 2026 — Women in Tech**, selected with
+  mentorship, skill-building and industry exposure through EPAM and
+  Nirmaan Organization
+- 🎤 **Student Coordinator & Master of Ceremony — SCOFT 2026**, International
+  Conference on Smart Computing and Optimization for Future Technologies;
+  coordinated the pre-conference technical talk series
+- ☁️ **AWS Builder Center** — LLM technical workshop and cloud/AI community event
+- 🚀 **Tec-Verse 2026**, Chennai Trade Centre — AI, quantum computing,
+  semiconductors and advanced manufacturing expo
+- 📣 **Build in public** — I share project journeys and learnings on
+  [LinkedIn](https://www.linkedin.com/in/harisha-s-)
 
 ---
 
