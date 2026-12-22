@@ -94,15 +94,18 @@ A live ordering system for a small fast-food shop: direct UPI payment with the
 exact cart total, orders on the owner's WhatsApp, live-location sharing,
 demand voting, and a write-only Firestore database — on one permanent link.
 
-### 📚 RAG Application — Tier 1 to Tier 2 Model Engineering
-*Python · LangChain · Hugging Face*
+### 📚 [Text Interrogator 2.0 — RAG Application](https://github.com/Harisha1708/Text_interrogator) · [Live demo](https://textinterrogator-7g3svf3mtiynkdxrptx8dg.streamlit.app)
+*Python · Streamlit · Gemini · LlamaIndex · ChromaDB · Supabase · PyMuPDF*
 
-Cloud-hosted RAG application answering complex queries from academic textbook
-content, with semantic chunking, embeddings, vector retrieval, source
-attribution and similarity scoring. Added API-key protection and mitigated
-prompt/data-injection vulnerabilities; documented retrieval tuning and deployment.
+AI-powered document intelligence: upload PDFs and ask natural-language
+questions, with context-aware answers grounded in the uploaded sources.
+Features dynamic PDF upload, separate conversations with isolated document
+contexts, RAG-based retrieval, and source references with document names,
+page numbers and excerpts. Built with semantic chunking, embeddings, vector
+retrieval, source attribution and similarity scoring, with API-key protection
+and prompt/data-injection mitigation.
 
-### 🛠️ QLoRA Fine-tuning — Code Debugging & Refactoring
+### 🛠️ [QLoRA Fine-tuning — Python Debugger & Refactor Specialist](https://github.com/Harisha1708/python-debugger-ui) · [Model weights](https://huggingface.co/sharisha/qwen-code-debugger-lora)
 *Python · QLoRA · Unsloth · Hugging Face*
 
 Created a structured JSON instruction dataset pairing buggy Python code with
