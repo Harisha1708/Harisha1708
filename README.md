@@ -120,6 +120,8 @@ demand voting, and a write-only Firestore database — on one permanent link.
 ### 📚 [Text Interrogator 2.0 — RAG Application](https://github.com/Harisha1708/Text_interrogator) · [Live demo](https://textinterrogator-7g3svf3mtiynkdxrptx8dg.streamlit.app)
 *Python · Streamlit · Gemini · LlamaIndex · ChromaDB · Supabase · PyMuPDF*
 
+<p align="center"><a href="https://textinterrogator-7g3svf3mtiynkdxrptx8dg.streamlit.app"><img src="assets/text-interrogator-card.png" alt="Text Interrogator 2.0 RAG application" width="720" /></a></p>
+
 AI-powered document intelligence: upload PDFs and ask natural-language
 questions, with context-aware answers grounded in the uploaded sources.
 Features dynamic PDF upload, separate conversations with isolated document
@@ -130,6 +132,8 @@ and prompt/data-injection mitigation.
 
 ### 🛠️ [QLoRA Fine-tuning — Python Debugger & Refactor Specialist](https://github.com/Harisha1708/python-debugger-ui) · [Model weights](https://huggingface.co/sharisha/qwen-code-debugger-lora)
 *Python · QLoRA · Unsloth · Hugging Face*
+
+<p align="center"><a href="https://huggingface.co/sharisha/qwen-code-debugger-lora"><img src="assets/qlora-card.png" alt="QLoRA Fine-tuning Python Debugger" width="720" /></a></p>
 
 Created a structured JSON instruction dataset pairing buggy Python code with
 corrected solutions and root-cause explanations, then fine-tuned
