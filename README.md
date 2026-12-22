@@ -26,6 +26,8 @@ I don't stop at learning concepts — I build them, deploy them, and put them in
 front of real users. Alongside technical work, I coordinate hackathons and
 college events, because building with people is as important as building with code.
 
+**Open to AI/ML internships, research opportunities and collaborations.**
+
 > **My rule:** a project is not finished when it runs on my laptop.
 > It is finished when a real person can use it.
 
@@ -131,6 +133,29 @@ corrected solutions and root-cause explanations, then fine-tuned
 **Qwen2.5-Coder-1.5B** using QLoRA with 4-bit quantization, Unsloth
 and Hugging Face TRL on a Colab T4 GPU — tracked loss and convergence, and
 published the LoRA adapters to Hugging Face Hub.
+
+### 🌍 [Offline Disaster Reporting System](https://github.com/Harisha1708/offline-disaster-reporting-system) · [Live app](https://mini-project-5d70a.web.app)
+
+*Offline-first PWA · IndexedDB · Firebase sync · GPS*
+
+Report emergencies even without internet: reports are saved on the device
+and sync automatically when connectivity returns, with GPS location and a
+rescue dashboard for responders.
+
+### 🏥 [HealthBridge AI](https://github.com/Harisha1708/Healthbridge-AI) · [Live demo](https://sky-ring-74122385.figma.site)
+
+*Symptom triage · multilingual English/Tamil/Hindi · maps*
+
+Guides users from symptoms to the right level of care with context-aware
+triage, nearby facility discovery and clear next steps.
+
+### 👁️ [Web Camera Object Detection — YOLO](https://github.com/Harisha1708/web-camera-Object-detection-using-YOLO)
+
+*Python · OpenCV · YOLO · real-time computer vision*
+
+Live object detection from a web camera: frames are processed in real time
+and shown with bounding boxes, labels and confidence scores.
+
 
 ---
 
