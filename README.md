@@ -1,0 +1,175 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7C3AED,50:2563EB,100:06B6D4&text=Hi%2C%20I%27m%20Harisha%20S&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Research%20%7C%20Leadership%20%7C%20Real-world%20Builder&descAlignY=60&descSize=17" alt="Harisha S" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=760&lines=Third-year+B.Tech+AI+%26+Data+Science+student;Research-minded.+Builder+by+practice.;Leadership+%26+coordination+is+my+superpower.;500-day+Duolingo+streak+%F0%9F%94%A5;Turning+concepts+into+working+systems." alt="Typing intro" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harisha1708/foodie-maniac-website"><img src="https://img.shields.io/badge/Featured-FOODIE%20MANIAC-d92323?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://foodie-maniac.web.app"><img src="https://img.shields.io/badge/Live-foodie--maniac.web.app-06B6D4?style=for-the-badge&logo=firebase&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Duolingo-500%20day%20streak-58CC02?style=for-the-badge&logo=duolingo&logoColor=white" />
+  <a href="mailto:harishanaga17@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+
+## 👋 About Me
+
+I'm **Harisha S**, a third-year **B.Tech Artificial Intelligence & Data Science**
+student at **Saveetha Engineering College, Chennai (2024–2028)**, focused on
+Machine Learning, Deep Learning, Generative AI, RAG, LLMs and Computer Vision.
+
+I don't stop at learning concepts — I build them, deploy them, and put them in
+front of real users. Alongside technical work, I coordinate hackathons and
+college events, because building with people is as important as building with code.
+
+> **My rule:** a project is not finished when it runs on my laptop.
+> It is finished when a real person can use it.
+
+<details>
+<summary><b>🔬 My research interests & skills — click to open</b></summary>
+
+<br>
+
+**Research interests**
+- Retrieval-Augmented Generation (RAG) and semantic search
+- LLM fine-tuning and evaluation
+- AI agents and agentic workflows
+- Computer vision applications
+- How AI can solve real problems for small businesses and everyday users
+- Future interest: ML + quantum computing
+
+**Research skills**
+- Framing a question and comparing approaches before building
+- Document processing, semantic chunking and embedding experiments
+- Vector retrieval, similarity scoring and source attribution
+- Dataset creation for instruction fine-tuning
+- Model training, evaluation and documenting what worked — and what didn't
+- Keeping **Projects** and **Research** separate: research needs a question,
+  a comparison and a finding
+
+</details>
+
+<details>
+<summary><b>🎤 Leadership & coordination — click to open</b></summary>
+
+<br>
+
+- **Coordinator — QNX Hackathon** — event logistics, technical infrastructure
+  and participant coordination
+- **Coordinator — Drestein Event** — inter-departmental coordination,
+  technical scheduling and on-ground event execution
+- **Student organiser/coordinator — IBM Hackathon** at my college, with my team
+- **Student coordinator — C-DAC program**
+- Coordinated conference papers and college event management with my team
+
+Coordination taught me planning, communication, teamwork and staying calm
+when an event does not go as planned — skills I bring into every project.
+
+</details>
+
+<details>
+<summary><b>🌍 Languages & an interesting fact — click to open</b></summary>
+
+<br>
+
+- **Spoken languages:** English · Tamil · Telugu
+- 🇩🇪 **German** — learning it as a foreign language
+- 🔥 **500-day Duolingo streak** — consistency is my habit, in languages
+  and in learning AI. One day at a time, every day.
+
+</details>
+
+---
+
+## 🚀 Projects
+
+### 🍗 [FOODIE MANIAC — WhatsApp ordering website](https://github.com/Harisha1708/foodie-maniac-website) · [Live](https://foodie-maniac.web.app)
+
+*A real shop. Real customers. One QR code. Zero middlemen.*
+
+A live ordering system for a small fast-food shop: direct UPI payment with the
+exact cart total, orders on the owner's WhatsApp, live-location sharing,
+demand voting, and a write-only Firestore database — on one permanent link.
+
+### 📚 RAG Application — Tier 1 to Tier 2 Model Engineering
+*Python · LangChain · Hugging Face*
+
+Cloud-hosted RAG application answering complex queries from academic textbook
+content, with semantic chunking, embeddings, vector retrieval, source
+attribution and similarity scoring. Added API-key protection and mitigated
+prompt/data-injection vulnerabilities; documented retrieval tuning and deployment.
+
+### 🛠️ QLoRA Fine-tuning — Code Debugging & Refactoring
+*Python · QLoRA · Unsloth · Hugging Face*
+
+Created a structured JSON instruction dataset pairing buggy Python code with
+corrected solutions and root-cause explanations, then fine-tuned
+**Qwen2.5-Coder-1.5B** using QLoRA with 4-bit quantization, Unsloth
+and Hugging Face TRL on a Colab T4 GPU — tracked loss and convergence, and
+published the LoRA adapters to Hugging Face Hub.
+
+---
+
+## 🧰 Technical Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,pytorch,tensorflow,sklearn,opencv,html,css,js,firebase,git,github,vscode" alt="Skills" />
+</p>
+
+| Area | Skills |
+|---|---|
+| **Languages** | Python · Java · SQL |
+| **ML / DL** | Machine Learning · Deep Learning · Neural Networks · Transformers · LLMs |
+| **GenAI** | RAG · AI Agents · Prompt Engineering · Embeddings · Vector Retrieval · Fine-tuning · QLoRA |
+| **Libraries** | NumPy · Pandas · scikit-learn · TensorFlow · PyTorch · OpenCV · Matplotlib |
+| **Tools** | VS Code · Google Colab · Jupyter · Git · GitHub · FastAPI · Streamlit · Firebase |
+| **Concepts** | Data Preprocessing · Model Training · Evaluation · Computer Vision · Deployment |
+
+---
+
+## 🎓 Learning & Experience
+
+- **Deloitte** — Data Analytics Job Simulation (Forage)
+- **Tata** — GenAI Powered Data Analytics Job Simulation (Forage)
+- **Deloitte Australia** — Technology Job Simulation (Forage)
+- **NVIDIA** — Generative AI Course
+- **Coursera** — Deep Learning & Neural Networks coursework: neural-network
+  architectures, training paradigms, model topologies and hierarchical
+  representation learning
+
+*Job simulations are practical training experiences, listed honestly as such.*
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Harisha1708&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harisha1708&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Harisha1708&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harisha1708&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+</p>
+
+---
+
+## 🎯 Currently
+
+- 🔭 Exploring agentic AI, RAG evaluation and LLM engineering
+- 🌱 Building a research portfolio with real questions and findings
+- 🎯 Preparing for placements with strong technical + communication skills
+- 🔥 Keeping the Duolingo streak alive — day 500 and counting
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:06B6D4,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
+</p>
+
+<p align="center"><i>Thanks for visiting my profile — start with the featured project above, it is live and real.</i> 🍗</p>
