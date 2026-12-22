@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7C3AED,50:2563EB,100:06B6D4&text=Hi%2C%20I%27m%20Harisha%20S&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Research%20%7C%20Leadership%20%7C%20Real-world%20Builder&descAlignY=60&descSize=17" alt="Harisha S" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7C3AED,50:2563EB,100:06B6D4&text=Hi%2C%20I%27m%20Harisha%20S&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Data%20Science%20%7C%20Research%20%7C%20Leadership%20%7C%20Real-world%20Builder&descAlignY=60&descSize=17" alt="Harisha S" />
 </p>
 
 <p align="center">
@@ -155,9 +155,6 @@ published the LoRA adapters to Hugging Face Hub.
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Harisha1708&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Harisha1708&theme=tokyo-night&hide_border=true" alt="Activity graph" />
-</p>
 
 ---
 
